@@ -1,1 +1,0 @@
-Please see documentation at https://github.com/kaspanet/docs/
